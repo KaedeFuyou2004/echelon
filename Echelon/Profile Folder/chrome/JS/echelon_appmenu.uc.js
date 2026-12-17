@@ -8,7 +8,7 @@
 let g_echelonFirefoxButton = null;
 
 {
-	var { PrefUtils, waitForElement, BrandUtils, renderElement } = ChromeUtils.import("chrome://userscripts/content/echelon_utils.uc.js");
+	var { PrefUtils, waitForElement, BrandUtils, renderElement } = ChromeUtils.importESModule("chrome://modules/content/EchelonUtils.sys.mjs");
 	renderElement = renderElement.bind(window);
 	waitForElement = waitForElement.bind(window);
 

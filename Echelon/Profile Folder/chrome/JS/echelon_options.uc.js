@@ -6,7 +6,7 @@
 // ==/UserScript==
 
 {
-    var { waitForElement } = ChromeUtils.import("chrome://userscripts/content/echelon_utils.uc.js");
+    var { waitForElement } = ChromeUtils.importESModule("chrome://modules/content/EchelonUtils.sys.mjs");
     waitForElement = waitForElement.bind(window);
 
     let strings = Services.strings.createBundle("chrome://echelon/locale/properties/menus.properties");

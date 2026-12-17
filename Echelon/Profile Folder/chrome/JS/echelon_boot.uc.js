@@ -5,6 +5,7 @@
 // @include			(.*)
 // @loadOrder       0
 // ==/UserScript==
+console.error('Echelon probe: boot.uc.js running in ' + location.href);
 
 let ECHELON_BOOT_CONFIG = {
 	/* Main browser window */
@@ -52,7 +53,7 @@ let ECHELON_BOOT_CONFIG = {
 		}
 		if (config?.wizard)
 			{
-				let { openEchelonWizardWindow } = ChromeUtils.import("chrome://userscripts/content/echelon_wizard.uc.js");
+				let openEchelonWizardWindow;
 				openEchelonWizardWindow = showEchelonWizard.bind(context);
 				openEchelonWizardWindow(true);
 	
